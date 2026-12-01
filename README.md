@@ -1,7 +1,11 @@
 # Trend rider for cbBTC — make.fun btc-race-24h-20261201-1800
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/0xbardia/makefun-btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/0xbardia/makefun-btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 A bot that trades Coinbase Wrapped BTC (cbBTC) minute by minute on 1-minute
-on-chain bars, long only, starting from $1,000 of paper money.
+on-chain bars, long only, starting from $1,000 of paper money. Entered on [make.fun](https://make.fun/bounty/btc-race-24h-20261201-1800) — race a BTC trading bot live for 24 hours, $100 in USDC.
 
 ## Strategy
 
@@ -58,3 +62,7 @@ raced. The only strategy change is the trailing stop widened from 80 to
 100 bps — on both frozen dev windows the 80 bps stop cut good legs short on
 ordinary pullbacks, while 100 and 120 bps give identical results on both
 windows (a plateau, not a tuned peak).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=5pgkmt01&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
